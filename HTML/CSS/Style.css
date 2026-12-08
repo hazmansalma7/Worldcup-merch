@@ -1,0 +1,496 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    background-color:darkred;
+    width: 100%; 
+    height: 100px;  
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.nav-parent {
+    width: 86%;
+    height: 60px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 110px;
+    height: 110px;
+    margin-top: -6px;
+    margin-left: -60px;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links ul li {
+    margin-left: 50px;
+    margin-top: 35px;
+}
+
+.nav-links ul li a {
+    text-decoration:none;
+    font-size:x-large;
+    color:white;
+     transition: 0.7s;
+}
+
+.nav-links ul li a:hover{
+    color:greenyellow;
+}
+
+
+.Cover {
+    width: 100% ;
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)) ,url(../Images/Cover-photo.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    text-align: center;
+    color:whitesmoke;
+    margin-top: 400px;
+}
+
+.title p {
+    font-size: larger;
+    padding: 10px;
+}
+
+.button {
+    margin-top: 10px;
+    padding: 10px;
+    border-width: 1.5px;
+    border-radius: 10px;
+    background-color:transparent;
+    transition: 0.7s;
+    color: white;
+}
+
+.button.button:hover {
+    background-color:greenyellow;
+}
+
+
+.Home {
+    background-color: darkred;
+    justify-content: right;
+    height: 600px;
+}
+
+.Home img {
+    width: 450px;
+    height: 450px;
+    border-radius: 10px; 
+    border: 30px solid white;
+    float: left;
+    margin-right: 100px;
+    margin-left: 80px;
+    margin-top: 80px;
+}
+
+
+.Home h2 {
+    color:white;
+    font-size:xx-large;
+    padding-top: 100px;
+}
+
+.Home p {
+    font-size: larger;
+    margin-top: 100px;
+    color: white;
+    line-height: 1.7;
+    max-width: 500px;
+    overflow: hidden;
+}   
+
+
+.About{
+    background-color: darkred;
+    justify-content: left;
+    height: 600px;
+}
+
+.About img {
+    width: 450px;
+    height: 450px;
+    border-radius: 10px; 
+    border: 30px solid white;
+    float: right;
+    margin-right: 80px;
+    margin-left: 100px;
+    margin-top: 80px;
+}
+
+
+.About h2 {
+    color:white;
+    font-size:xx-large;
+    padding-top: 60px;
+    margin-left: 80px;
+}
+
+.About p {
+    font-size: larger;
+    margin-top: 60px;
+    margin-left: 80px;
+    color: white;
+    line-height: 1.7;
+    max-width: 500px;
+    overflow: hidden;
+}   
+
+.About h3 {
+    margin-top: 70px;
+    margin-left: 80px;
+    color: white;
+    font-size: medium;
+}
+
+.About form {
+    margin-left: 80px;
+    padding-top: 5px;
+}
+
+.About button {
+    margin-left: 20px;
+}
+
+.About input[type="email"] {
+    width: 230px;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.Rate-us{
+    background-color: darkred;
+    justify-content: right;
+    height: 600px;
+}
+
+.Rate-us img {
+    width: 450px;
+    height: 450px;
+    border-radius: 10px; 
+    border: 30px solid white;
+    float: left;
+    margin-right: 80px;
+    margin-left: 100px;
+    margin-top: 80px;
+}
+
+
+.Rate-us h2 {
+    color:white;
+    font-size:xx-large;
+    padding-top: 50px;
+    margin-left: 80px;
+}
+
+.Rate-us p {
+    font-size: larger;
+    margin-top: 50px;
+    margin-left: 80px;
+    color: white;
+    line-height: 1.7;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+.Rate-us form {
+    margin-top: 20px;
+    margin-left: 80px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    max-width: 450px;
+}
+
+.Rate-us form input[type="radio"] {
+    display: none;
+}
+
+.Rate-us form label {
+    font-size: 40px;
+    margin-left: 30px;
+    color: lightgrey;
+    cursor: pointer;
+    transition: 0.2s;
+    order: 0;
+}
+
+.Rate-us form label:hover,
+.Rate-us form label:hover ~ label,
+.Rate-us form input[type="radio"]:checked ~ label {
+    color:gold;
+}
+
+.Rate-us form textarea {
+    width:100%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: medium;
+    order: 1;
+}
+
+.Rate-us button {
+    order: 3;
+}
+
+.links {
+    background-color: darkred;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 80px;
+}
+
+.links h2 {
+    font-size: x-large;
+    color: white;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    border-top: 2px solid white;
+    padding-top: 30px;
+    gap: 30px;
+    width: 100%;
+}
+
+.icons img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: 0.5s;
+    object-fit: cover;
+}
+
+.icons a {
+    border-radius: 50%;
+}
+
+.icons a:hover img {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px gold;
+}
+
+/*------Products-page------*/
+
+.navbar2 {
+    background-color:darkred;
+    width: 100%; 
+    height: 100px;  
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-bottom: 2px solid white;
+}
+
+.nav-parent2 {
+    width: 86%;
+    height: 60px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo2 img{
+    width: 110px;
+    height: 110px;
+    margin-top: -6px;
+    margin-left: -60px;
+}
+
+.nav-links2 ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.nav-links2 ul li {
+    margin-left: 50px;
+    margin-top: 35px;
+}
+
+.nav-links2 ul li a {
+    text-decoration:none;
+    font-size:x-large;
+    color:white;
+     transition: 0.7s;
+}
+
+.nav-links2 ul li a:hover{
+    color:greenyellow;
+}
+
+
+.Cover2 {
+    background-color: darkred;
+    width: 100% ;
+    min-height: 30vh;
+}
+
+main {
+    background-color: darkred;
+    min-height: 100vh; 
+    color: white;
+    padding-top: 10px; 
+}
+
+input[name="country-filter"] {
+    display: none;
+}
+
+.filter-menu {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px; 
+    width: 86%;
+    margin: 0 auto 50px auto;
+}
+
+.filter-menu h2 {
+    margin-right: 40px; 
+    font-size: x-large;
+}
+
+.filterButton {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #eee;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#filter-Egypt:checked ~ .filter-menu [for="filter-Egypt"],
+#filter-Spain:checked ~ .filter-menu [for="filter-Spain"],
+#filter-Morocco:checked ~ .filter-menu [for="filter-Morocco"],
+#filter-Brazil:checked ~ .filter-menu [for="filter-Brazil"],
+#filter-France:checked ~ .filter-menu [for="filter-France"],
+#filter-Norway:checked ~ .filter-menu [for="filter-Norway"],
+#filter-All:checked ~ .filter-menu [for="filter-All"] {
+    background-color: darkred;
+    color: white;
+    font-weight: bold;
+    border: 1px solid white;
+}
+
+#filter-Egypt:checked ~ section .product-card:not(.item-egypt),
+#filter-Spain:checked ~ section .product-card:not(.item-spain),
+#filter-Morocco:checked ~ section .product-card:not(.item-morocco),
+#filter-Brazil:checked ~ section .product-card:not(.item-brazil),
+#filter-France:checked ~ section .product-card:not(.item-france),
+#filter-Norway:checked ~ section .product-card:not(.item-norway) {
+    display: none;
+}
+
+.section-title {
+    text-align: center;
+    font-size: xx-large;
+    color: white;
+    margin: 40px 0 30px;
+}
+
+.jerseys-grid, .flags-grid, .headwear-grid, .accessories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 40px; 
+    width: 86%;
+    margin: 0 auto; 
+    padding-bottom: 80px;
+}
+
+.product-card {
+    background-color: whitesmoke;
+    color: black; 
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product-card img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.product-card h3 {
+    font-size: x-large;
+    margin-bottom: 10px;
+}
+
+.product-card .price {
+    font-size: x-large;
+    color: darkred;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.cart-btn {
+    padding: 12px 30px;
+    background-color: darkred;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: large;
+    font-weight: bold;
+    transition: 0.4s;
+    border: 2px solid darkred;
+    width: 80%;
+}
+
+.cart-btn:hover {
+    background-color: greenyellow;
+    color: darkred;
+    border-color: greenyellow;
+}
+
+main section {
+    margin-bottom: 100px;
+}
+
+
+.filterButton:hover {
+    background-color: greenyellow;
+    color:black;
+}
